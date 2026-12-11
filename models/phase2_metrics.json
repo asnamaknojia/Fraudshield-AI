@@ -1,0 +1,68 @@
+{
+  "model": "xgboost_baseline",
+  "model_version": "phase2.0.0",
+  "rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "fraud_rate": 0.036,
+  "threshold": 0.5,
+  "precision": 0.8695652173913043,
+  "recall": 0.9090909090909091,
+  "f1": 0.8888888888888888,
+  "roc_auc": 0.9965397923875432,
+  "pr_auc": 0.9555944055944057,
+  "confusion_matrix": [
+    [
+      575,
+      3
+    ],
+    [
+      2,
+      20
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9965337954939342,
+      "recall": 0.9948096885813149,
+      "f1-score": 0.9956709956709957,
+      "support": 578.0
+    },
+    "1": {
+      "precision": 0.8695652173913043,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.8888888888888888,
+      "support": 22.0
+    },
+    "accuracy": 0.9916666666666667,
+    "macro avg": {
+      "precision": 0.9330495064426192,
+      "recall": 0.9519502988361119,
+      "f1-score": 0.9422799422799423,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.9918782809635045,
+      "recall": 0.9916666666666667,
+      "f1-score": 0.9917556517556517,
+      "support": 600.0
+    }
+  },
+  "features": [
+    "amount",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_new_device",
+    "is_new_beneficiary",
+    "transaction_velocity",
+    "user_avg_amount",
+    "amount_to_avg_ratio",
+    "user_avg_velocity",
+    "location_mismatch",
+    "transaction_type",
+    "device_type",
+    "location"
+  ],
+  "data_note": "Synthetic demonstration data; metrics are not evidence of real-world bank fraud performance."
+}

@@ -1,0 +1,40 @@
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# ML artifacts - exclude by default
+models/*.pkl
+models/*.joblib
+models/*.json
+/data/synthetic/*.csv
+
+# Include required FraudShield AI deployment artifacts
+!/models/xgboost_phase2.joblib
+!/models/phase2_metrics.json
+!/data/synthetic/transactions.csv
+
+# OS
+.DS_Store
+
+
+
+*.tsbuildinfo

@@ -1,0 +1,14 @@
+{
+  "component_weights": {
+    "transaction_risk": 0.30,
+    "behavioral_risk": 0.20,
+    "device_location_risk": 0.15,
+    "scam_language_risk": 0.20,
+    "network_risk": 0.15
+  },
+  "risk_tiers": {
+    "low_max": 30,
+    "medium_max": 70
+  },
+  "notes": "component_weights must sum to 1.0. Edit this file to re-tune the engine without touching code. Loaded by app.services.risk_engine at request time (not cached at import) so changes take effect on next API call."
+}
